@@ -1,0 +1,18 @@
+.par {
+    text-align:right;
+    color:blue;
+    background-color: pink;
+}
+.impar {
+        text-align: left;
+        color:rgb(150, 73, 85);
+        background-color: lightblue;
+}
+h1 {
+    font:italic;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-color: bisque;
+    color:blueviolet;
+    border-bottom:dotted;
+    text-align:center;
+}
